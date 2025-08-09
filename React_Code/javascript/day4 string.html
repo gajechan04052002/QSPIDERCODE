@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+//String creation:
+//------------------
+
+let str1='hello'
+let str2="HELLO"
+let str3=`hello`
+
+//how to know the length of the string?     `   
+//--------------------------------------------
+console.log(str1.length);
+
+//methods :
+//---------------
+
+//1.toUpperCase()
+//----------------
+// this method is used to convert a string into uppercase and it will return one new string.
+// orginal string will not change.
+
+let upper=str1.toUpperCase();//HELLO
+console.log(str1);//hello
+
+//2.toLowerCase()
+//-----------------
+//it is used to convert a string into lowercase and it will return one new string.
+//orginal string will not change.
+
+let lower=str2.toUpperCase();//hello
+console.log(str2);//HELLO
+console.log(lower);//hello
+
+//3.indexOf()
+//--------------
+//it is used to know the index of given character.
+//it will take the first occurance of the character.
+//if the character is not present it will return -1'.
+
+let str="hello hello";
+//       012345678910
+console.log(str.indexOf("l"));//2
+
+
+//4.includes();
+//---------------
+//it is used to know whether one string is present or not inside another string.
+//if it string is present it will return true otherwise it will return false.
+console.log(str1.includes("l"));//true
+
+
+//5.LastIndexOf()
+//-------------------
+//it is used to know the last occurance of the given character.
+
+console.log(str.lastIndexOf("l"));//9
+
+//6.charAt()
+//---------------
+//it is used to get the character who is present at the specific index.
+
+console.log(str2.charAt("L"));
+
+//7.trim()
+//------------
+//this method is used to remove the white space from both the sides of the string
+let str4="  hello  "
+console.log(str4)
+console.log(str4.length)
+
+let trimmedstr =str4.trim()
+console.log(trimmedstr)
+console.log(trimmedstr.length)
+
+
+//8.concat()
+//------------
+
+//it is used to concat two or more than two strings together and it return one new string.
+
+let msg="hello how are you"
+let friendname="ragul"
+
+let combinestr =msg.concat(" ",friendname,"?")
+console.log(combinestr)
+
+// 9. split()
+//--------------------
+
+
+let sentence ="hello how are you"
+
+console.log(sentence.split("e"))
+
+//10.slice()
+//-------------
+
+//it is used to used to extract string from another string.
+//it will take two parameters (startIndex and endIndex)
+//it will not includes the endIndex value.
+
+console.log(sentence.slice(2,8))
+
+//if we give only start index then it will print all the character form that start index to end of the string.
+
+console.log (sentence.slice(2))
+
+//we can give negative value also
+console.log (sentence.slice(-5,-1))
+console.log (sentence.slice(-5))
+
+// ! 11.  substring()
+//--------------------
+//it is used to used to extract string from another string.
+//it will take two parameters (startIndex and endIndex)
+//it will not includes the endIndex value.
+
+//todo : here if we give negative value,it will be converted to 0.
+//todo : if we give startIndex > endIndex ,it will swap the index
+console.log(sentence.substring(1,4))
+console.log(sentence.substring(-5))
+console.log(sentence.substring(4,1))
+
+
+// ! string interpolation
+//-------------------------
+ let a=10
+ let b=20
+ console.log( `the value of a is ${a}`)
+ console.log( `the value of a is ${a+b}`)
+
+
+ //! how to create string by using object 
+
+ let strob=new String("hello")
+ console.log(strob)
+ 
+    </script>
+    <h1>Mani kandan fire...!</h1>
+</body>
+</html>

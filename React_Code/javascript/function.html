@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Function js</title>
+  </head>
+  <body>
+    <script>
+      let a = 10;
+
+      // !1) named function
+
+      function display() {
+        console.log("i am display function");
+      }
+      display();
+
+      //! function with parameter
+      function display2(age, sname) {
+        console.log(age, sname);
+      }
+      display2(22, "dheeran");
+
+      // !function with return values
+
+      function add(a, b) {
+        return a + b;
+      }
+      let result = add(5, 5);
+      console.log(result);
+      console.log(add(20, 20));
+
+      //======================================================
+
+      // ! 2)anonymous function
+
+      let anonymous = function () {
+        console.log("i am anonymous function");
+      };
+      anonymous();
+
+      let multiply = function (a, b) {
+        console.log(a * b);
+      };
+      multiply(3, 2);
+
+      // 3)Arrow function
+      let msg = () => {
+        console.log("i am arrow function...!n");
+      };
+      msg();
+
+      let hello = () => {
+        console.log("hello....!");
+      };
+      hello();
+      //================================================
+
+      // 4) nested function
+
+      let outer = () => {
+        let a = 10;
+        console.log("i'm outer function");
+        let inner = () => {
+          console.log("i'm inner function");
+          let b = 20;
+          console.log(a + b);
+        };
+        inner();
+      };
+      outer();
+
+      //lexical scopping
+
+      //---> when ever we are creating nested function ,inner function can take the property
+    //of the outer function but the outer function can't take the properties of the inner function.
+      // this is called Lexical Scopping.
+
+      // !Higher order function and callback function
+      //-----------------------------------------------------
+      // ---> any function that takes another function as parameter is called Higher order function
+     
+      //what is call back function ?
+     //-----------------------------------
+// the function which we are sending as a parameter to the higher-order-function is called callback function.
+      
+      // ! abc is higher order function
+
+      let abc=(age,work) =>{
+        console.log(`age is :${age}`)
+        work()
+      }
+      abc(10, () =>{
+        console.log("i am sleeping")     // callback function
+      })
+
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+@media(max-width:300px){
+    .box1{
+        background-color: black;
+    }
+   
+}
+ .container{
+        background-color: antiquewhite;
+        display:flex;
+    }
+.container >.box{
+    height:200px;
+    width:300px;
+    flex-direction: row;
+    border: 3px solid black;
+    background-color: crimson;
+}
+@media(max-width:550px){
+    .container{
+        flex-direction: column;
+        gap:30px;
+        background-color: aqua;
+
+    }
+    h1{
+        color: chartreuse;
+    }
+    .box{
+        background-color: darkgreen;
+    }
+}
+.box{
+    border-radius: 20px;
+}

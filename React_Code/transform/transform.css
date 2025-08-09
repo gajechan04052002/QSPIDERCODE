@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.outer{
+    background-color: black;
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background:radial-gradient(to right ,red,yellow,black,blue,white);
+}
+.inner{
+    height: 200px;
+    width: 200px;
+    background-color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    box-shadow: 10px 10px 10px yellow;
+    transition: all 2s ease-in-out;
+}
+.outer > .inner:hover{
+    transform: translateX(200px,300px);
+    border-radius:50%;
+    background-color: yellow;
+    transform:scale(1.5);
+    rotate: 360deg;
+    box-shadow: -10px -10px 10px yellow;
+    transform: skew(80deg);
+}

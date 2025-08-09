@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+    <style>
+        body{
+            height:100vh;
+            background-color: coral;
+            
+        }
+        h1,p{
+            text-shadow: 1px 2px 3px yellowgreen;
+            text-transform: uppercase;
+            border:1px solid blueviolet;
+text-decoration: underline;
+height:30px;
+
+        }
+    </style>
+</head>
+<body>
+    <h1 id="heading">DOM in Javascript</h1>
+    <p id="p1">this is para</p>
+    <div class="con">
+        <h1>this is container1</h1>
+    </div>
+     <div id="con">
+        <h1>this is container2</h1>
+    </div>
+
+
+
+    <script>
+
+       // <!-- document.getElementById() -->
+       let para1= document.getElementById("p1")
+       console.log(para1);
+
+      // <!-- document.querySelector() -->
+
+     let con1=document.querySelector(".con")
+      console.log(con1);
+
+        let con2=document.querySelector("#con")
+      console.log(con2);
+
+      let heading1=document.getElementById("heading")
+      console.log(heading1);
+      heading1.innerText=`DOM in HTML AND JAVASCRIPT`
+    </script>
+</body>
+</html>

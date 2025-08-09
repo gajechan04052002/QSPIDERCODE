@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+         <style>
+        .con{
+            height: 200px;
+            width: 350px;
+            border: 2px solid red;
+        }
+
+        .container4{
+            background-color: yellow;
+            height: 200px;
+            width: 300px;
+            border-radius: 20px;
+        }
+
+        .dark{
+            background-color: #212121;
+            color:white;
+        }
+    </style>
+
+</head>
+<body>
+
+     <h1 id="heading1"> DOM in javascript</h1>
+     <p id="p1"> this is para</p>
+     
+     <div class="con">
+        <h1> this is container1</h1>
+     </div>
+
+     <div class="con" id="con2">
+        <h1> this is container2</h1>
+        <p> Lorem ipsum dolor sit amet.</p>
+     </div>
+
+     <div id="con3">
+
+     </div>
+
+     <p id="para2"></p>
+
+
+     <div id="con4" >
+        <h2> I am con4</h2>
+     </div>
+
+     <ul id="names">
+
+     </ul>
+
+     <button>click</button>
+
+
+
+    <script>
+        // ! 1. how to target element 
+
+
+// ? document.getElementById()
+
+
+let para1 = document.getElementById("p1")
+
+console.log(para1)
+
+
+// ? document.querySelector()
+
+let con1 = document.querySelector(".con")
+
+console.log(con1)
+
+
+
+let con2 = document.querySelector("#con2")
+
+console.log(con2)
+
+
+// ! 
+
+
+let heading1 = document.getElementById("heading1")
+
+
+heading1.innerText = `DOM in HTML And Javascript`
+
+// console.log(heading1)
+
+
+
+let con3 = document.getElementById("con3")
+
+// con3.innerText = "this is container3"
+
+con3.innerHTML = `<h1> this is container3</h1> <p> this is para</p>`
+
+
+
+console.log(con2.innerText)
+
+console.log(con2.innerHTML)
+
+
+let para2= document.getElementById("para2")
+
+console.log(para2)
+
+para2.innerText = `I am para2`
+
+// ! how to add css 
+
+
+para2.style.color="red"
+para2.style.backgroundColor="green"
+
+// !  how to add/remove class 
+
+
+let con4 = document.getElementById("con4")
+
+con4.classList.add("container4")
+
+console.log(con4.classList)
+
+document.body.classList.add("dark")
+document.body.classList.remove("dark")
+
+
+// ! how to create element 
+
+let paragraph = document.createElement("p")
+
+paragraph.innerText = ` I am para form js file`
+
+paragraph.style.color = "blue"
+
+
+con4.prepend(paragraph)
+
+let getData = async()=>{
+    try{
+
+        let res = await fetch("https://fakestoreapi.com/products");
+        let data = await res.json()
+        // console.log(data)
+
+        data.map((ele)=>{
+
+            let li = document.createElement("li")
+            li.innerText = ele.title
+
+            // let ul = document.getElementById("names")
+
+            // ul.append(li)
+            console.log(ele.title)
+            // console.log(ul.title)
+        })
+
+    }
+    catch(err)
+    {
+         console.log(err)
+    }
+}
+
+getData()
+    </script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Table in HTML</title>
+
+    <style>
+      table {
+        border-collapse: collapse;
+      }
+      tr:nth-child(2n) {
+        background-color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Table in HTML</h1>
+    <table border="1" width="400" cellspacing="10" cellpadding="5">
+      <tr>
+        <td>EID</td>
+        <td>ENAME</td>
+        <td>MGR</td>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Dheeran</td>
+        <td>2</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Gajendiran</td>
+        <td>3</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Mani</td>
+        <td>4</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Abdhul</td>
+        <td>5</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>shark</td>
+        <td>1</td>
+      </tr>
+    </table>
+
+    <h1>row-col span</h1>
+    <table border="1" width="400" cellspacing="10" cellpadding="5">
+      <th>EID</th>
+      <th>ENAME</th>
+      <th>MGR</th>
+      <tr>
+        1
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Dheeran</td>
+        <td rowspan="2">2</td>
+      </tr>
+      <tr>
+        <td rowspan="2">2</td>
+        <td>Mani</td>
+      </tr>
+      <tr>
+        <td colspan="2">Amith charen</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td colspan="2">Sherwack</td>
+      </tr>
+    </table>
+
+    <h1>HOME WORK TABLE</h1>
+    <table border="1" width="800" height="400">
+      <tr>
+        <th>DAY/PERIOD</th>
+        <th>
+          I <br />
+          9:30-10:20
+        </th>
+        <th>II <br />10:20-11:10</th>
+        <th>III <br />12:00-12:40</th>
+        <th>12:00-12:40</th>
+        <th>
+          IV <br />
+          12:40-1:30
+        </th>
+        <th>
+          V <br />
+          1:30-2:20
+        </th>
+        <th>
+          VI <br />
+          2:20-3:10
+        </th>
+        <th>
+          VII <br />
+          3:10-4:00
+        </th>
+      </tr>
+      <tr>
+        <td>MONDAY</td>
+        <td>ENG</td>
+        <td>MAT</td>
+        <td>CHE</td>
+        <td rowspan="5">LUNCH</td>
+        <td colspan="3">LAB</td>
+        <td>PHY</td>
+      </tr>
+      <tr>
+        <td>TUESDAAY</td>
+        <td colspan="3">LAB</td>
+        <td>ENG</td>
+        <td>CHE</td>
+
+        <td>MAT</td>
+        <td>SPORTS</td>
+      </tr>
+      <tr>
+        <td>WEDNESDAY</td>
+        <td>MAT</td>
+        <td>PHY</td>
+        <td>ENG</td>
+        <td>CHE</td>
+        <td colspan="3">LIBRARY</td>
+      </tr>
+      <tr>
+        <td>THURSDAY</td>
+        <td>PHY</td>
+        <td>ENG</td>
+        <td>CHE</td>
+        <td colspan="3">LAB</td>
+        <td>MAT</td>
+      </tr>
+      <tr>
+        <td>FRIDAY</td>
+        <td>ENG</td>
+        <td>MAT</td>
+        <td>CHE</td>
+        <td colspan="3">LAB</td>
+        <td>ENG</td>
+      </tr>
+    </table>
+
+    <h1>FRUITS INFORMATION</h1>
+    <table border="1" height="auto">
+      <tr>
+        <th>Fruit Image</th>
+        <th>Fruit name</th>
+        <th>Dishes you can Make</th>
+      </tr>
+      <tr>
+        <td>
+          <img
+            src="https://easy-peasy.ai/cdn-cgi/image/quality=80,format=auto,width=700/https://fdczvxmwwjwpwbeeqcth.supabase.co/storage/v1/object/public/images/f1b2918b-ea3d-498e-ba2c-6ce57fab99ea/6ababdec-174c-4d81-979e-1a08d797ad2c.png"
+            alt="Apple image"
+            height="200"
+          />
+        </td>
+        <td>Apple</td>
+        <td>
+          <ul>
+            <li>Aple pie</li>
+            <li>Apple crisp</li>
+            <li>Apple salad</li>
+          </ul>
+        </td>
+      </tr>
+
+      <tr>
+        <td>
+          <img
+            src="data:image/jpeg;base64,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"
+            alt="mango image"
+          />
+        </td>
+        <td>Mango</td>
+        <td>
+          <ul>
+            <li>Mango Smoothie</li>
+            <li>Mango pickles</li>
+            <li>Mango Pancakes</li>
+          </ul>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <img
+            src="https://images.all-free-download.com/images/thumbjpg/orange_flower_fruit_picture_elegant_decor_6931369.jpg"
+            alt="Ornge image"
+            width="200"
+          />
+        </td>
+        <td>Orange</td>
+        <td>
+          <ul>
+            <li>Orange Juice</li>
+            <li>Orange Cake</li>
+            <li>Orange Salad</li>
+          </ul>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

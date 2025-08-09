@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object</title>
+</head>
+<body>
+    <script>
+      //  <!-- How to declare object -->
+
+      let student={
+        sname:"dheeran",
+        age:10,
+        isplayer:true,
+        skills:['html','css'],
+        work:function(){
+            console.log('sleep and study')
+        },
+        address:{
+            city:"chennai",
+            pin:632601
+        }
+
+      }
+      console.log(student);
+
+      console.log(`student age ${student.age} years`);
+
+      student.skills.map((s)=>{
+        console.log(s);
+      })
+      console.log(`student name :${student.sname.toUpperCase()}`);
+
+      console.log(`pin :${student.address.pin}`);
+
+      //<!--how to add  -->
+      student.address.state="tamilnadu";
+      console.log(student.address);
+
+      //<!--how to delete  -->
+      delete student.address.state;
+       console.log(student.address);
+
+    //<!-- modify  -->
+
+    console.log(student.isplayer);
+    student.isplayer=false;
+    
+    console.log(student.isplayer);
+
+    student.work();
+    let ob={
+        ob_name:'pen',
+        price:20,
+        color:'green',
+        work:function(){
+            console.log("it can write");
+        }
+
+
+    }
+    ob.work();
+
+    //<!--1. Object.key  -->
+    // it method will return all the keys in the form array.
+    let keys=Object.keys(ob)
+    console.log(keys);
+
+   // <!--  2.Object.values -->
+   // this method will return all the values in the form of array.
+
+   let values=Object.values(ob)
+   console.log(values);
+
+   // <!--  3.Object.entries -->
+   // this method will return one nested array where all the key and value pair
+   //will be stored in each individual array.
+
+   let key_value=Object.entries(ob)
+   console.log(key_value);
+
+
+   //***************<!-- 4.Object freeze -->**************
+   // we can't add,modify,delete
+
+   Object.freeze(ob)
+   ob.color="black"
+
+   delete ob.price
+
+   ob.price=400000
+   console.log(ob);// not changed
+
+   //<!-- 5.Object.isFrozen() -->
+// it is used to check whether the object is frozen or not.
+   let ob3={
+    ob_name:"manikandan",
+    price:10
+   }
+   console.log( Object.isFrozen(ob));
+
+  // <!-- 6. Object.seal() -->
+
+  //it is also similar to Object.freeze() method but here 
+  //we can modify the value.
+  //we can not add or delete.
+  console.log(ob3);
+  Object.seal(ob3);
+  delete ob3.price;
+  ob3.price=5000000;
+
+  console.log(ob3);
+
+console.log(Object.isFrozen(ob));
+
+
+//<!-- 7.Object.isSealed() -->
+
+//it is used to check  whether the object is sealed or not.
+//if it is sealed it will give true otherwise it will give false
+
+console.log(Object.isSealed(ob3));
+
+//<!-- 8. hasOwnProperty -->
+
+// it will check the given key is present or not.
+//if it is present it will give true otherwise it will give false.
+console.log(ob3.hasOwnProperty("price"));//true
+
+console.log(ob3.hasOwnProperty("color"));///false
+
+
+    </script>
+</body>
+</html>

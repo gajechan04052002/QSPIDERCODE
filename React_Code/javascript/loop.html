@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loop</title>
+</head>
+<body>
+    <h1>Loop</h1>
+    <script>
+        let nums =[20,30,40,50,60]; //30
+        let subjects=["html","css","js"]; 
+        console.log(nums[1]);
+        console.log(subjects[1]);//css
+
+        subjects.forEach((ele)=>{
+            console.log(ele);
+        })
+        /* output:
+        html
+        css
+        js
+        */
+
+        let students =[
+        {
+            sname:"rahul",
+             rollno:1,
+            address:{
+                city:"bangalore",
+                pin:12345
+        }
+    },
+        {
+             sname:"rohit",
+             rollno:47,
+            address:{
+                city:"mumbi",
+                pin:5667
+        }
+        },
+        {
+             sname:"virat",
+             rollno:100,
+            address:{
+                city:"delhi",
+                pin:8904
+        }
+        }];
+
+        students.forEach((ele)=>{
+            console.log(ele.address.city);
+        })
+        console.log("===============");
+        console.log(students[0]);
+    
+        console.log(students[1].sname);
+
+
+        //===================================================================
+
+      //  <!-- for-in & for-of -->
+      for(let i=0;i<=5;i++){
+        console.log(students[i]);
+      }
+
+      let arr=[10,20,30,40];
+      for(let i=0;i<=arr.length;i++){
+        console.log(i,arr[i]);
+      }
+      // for-in loop is taking index value.
+
+      for(let a in arr){
+        console.log(a,arr[a]);
+      }
+      // for-of loop will take the element.
+      for(let ele of arr){
+        console.log(ele);
+      }
+
+      // string
+      let msg="hello";
+      for(let i in msg){
+        console.log(i);//index 
+      }
+      for(let ch of msg){
+        console.log(ch);//character
+      }
+
+     // <!-- object -->
+     let ob={
+        sname:"abc",
+        rollno:35,
+        phno:3456271819
+     }
+     //for-in & for-of loop
+
+     for(let key in ob){
+        console.log(key);
+     }// sname rollno phno
+
+     //----------------------
+
+    //      for(let key of ob){
+    //           console.log(key);
+    //       }                   // error
+
+     
+    </script>
+</body>
+</html>

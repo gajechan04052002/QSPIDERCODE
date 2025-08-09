@@ -1,0 +1,27 @@
+
+.header >h1{
+    text-transform: uppercase;
+    text-align: center;
+}
+p{
+    text-align: justify;
+}
+.section >p{
+    text-indent:30px;
+    letter-spacing:3px;
+    word-spacing:3px;
+    line-height:25px;
+}
+.section >h2{
+    text-align:center;
+    word-spacing:3px;
+    text-transform:uppercase;
+    text-shadow:2px 5px 4px blue;
+    text-decoration:underline;
+    text-decoration-color:brown;
+    text-decoration-style : wavy;
+}
+.article >ol >li{
+    font-weight:bold;
+    font-size:20px;
+}

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Array</title>
+  </head>
+  <body>
+    <script>
+      let arr = [10, 20, 30, 40, 50];
+
+      //how to know the length of the array
+      console.log(arr.length);
+
+      //Arrays method
+      //1. push()
+      //----------------
+
+      //push method is used to add element at the end of the array
+      //and it will return the length of the modified array.
+
+      let x = arr.push(60);
+      console.log(arr);
+      console.log(x); // 6  ----->length of the array
+
+      let y = arr.push("hello");
+      console.log(y);
+      // 2.  pop()
+      //--------------
+
+      // it is used to remove the last element from the array and it will return the removed element.
+
+      let arr2 = [10, 20, 30];
+      let z = arr2.pop();
+      console.log(arr2); //[10, 20]
+      console.log(z); //30
+
+      // 3. unshift()
+
+      // this is used to add element at the starting of the array and it will return the length of the modified array.
+      let arr3 = [10, 20, 30];
+      arr3.unshift(6);
+      console.log(arr3);
+
+      //4. shift()
+
+      //it is used to remove element from the starting and it will return removed element.
+
+      let arr4 = [10, 20, 30];
+      arr4.shift(); // 10
+      console.log(arr4); //[20, 30]
+
+      // 5.indexOf()
+      //-------------------
+      //it is used to know the index of specified element.
+      let arr5 = [10, 20, 30, 40];
+      console.log(arr5.indexOf(20));
+
+      //6.concat()
+
+      let arr6 = [10, 20];
+      let arr7 = [30, 40];
+
+      let combinedArr = arr6.concat(arr7);
+      console.log(combinedArr);
+      //7.join()
+      //--------------
+
+      let arr8 = ["hello", "how", "are", "you"];
+      console.log(arr8.join(" ")); //o/p------->hello how are you
+      console.log(arr8.join("")); //o/p------->hellohowareyou
+
+      //8 . reverse()
+      //-------------------
+
+      let arr9 = [4, 5, 6, 7, 8];
+      console.log(arr9.reverse());
+      console.log(arr9);
+      //========================================================================================
+
+      //********   <!-- what is difference between slice() and splice() method  -->//***********
+      //--------------------------------------------------------------------------------------------
+
+      // 9.splice
+      //-----------
+      // splice() method  will modify the original array.
+      //it will take 3 parameters (startIndex,count Value,replace value)
+
+      //syntax : splice( startIndex , countIndex ,replaceIndex)
+
+      let arr10 = [10, 20, 30, 40, 50];
+      console.log(arr10.splice(2, 2)); // [30, 40]
+      let arr11 = [90, 80, 70, 60, 50];
+      arr11.splice(1, 2, "helllo");
+      console.log(arr11); // [90, 'helllo', 60, 50]
+
+      // <!-- Higher Order Array methods -->
+
+      //<!-- 1)forEach  -->
+      //it is higherOrder array method.
+      //it is used to traverse the array.
+      //it will take callback function there it can take 3 parameters. (element ,index,array)
+
+      let numbers = [15, 25, 35, 45];
+      numbers.forEach((ele, index, ar) => {
+        console.log(ele, index, ar);
+      });
+      /*
+         output:
+              15 0 (4) [15, 25, 35, 45]
+              25 1 (4) [15, 25, 35, 45]
+              35 2 (4) [15, 25, 35, 45]
+              45 3 (4) [15, 25, 35, 45]      
+                */
+      console.log("===============");
+      let count = 0;
+      numbers.forEach((ele) => {
+        count++;
+      });
+      console.log(`total number of elements :${count}`);
+      /*
+        let values=numbers.forEach(()=>{
+            return ele;
+        })
+        console.log(values); //undefined error */
+
+      //input :[15,25,35,45,65]
+      //output:[35,45,65]
+
+      let a = [15, 25, 35, 45, 65];
+      let greater = [];
+      a.forEach((ele) => {
+        if (ele > 25) {
+          greater.push(ele);
+        }
+      });
+      console.log(greater);
+
+      //<!--  2)filter -->
+
+      // it is higher order array method.
+      //it is used to check the condition,if the condition is matcjing then it will return the element.
+      //it can also take 3 parameters.
+
+      let greater25 = a.filter((ele) => {
+        return ele > 25;
+      });
+      console.log(greater25);
+
+      //---------------------------------------
+      //input :[15,25,35,45]
+      //output: []
+      let arrr = [15, 25, 35, 45];
+      let b = [];
+      let add100 = arrr.forEach((ele) => {
+        b.push(ele + 100);
+      });
+      console.log(b);
+
+      //<!-- 3. ) map() -->
+      //---------------------------
+
+      //it is higherOrder array method ,it is used to traverse the array and it can return the element.
+      //it can also three parameters.
+      //it can do any arithmetic operation with all the elements of the array.
+
+      let maparray = arrr.map((ele) => {
+        return ele + 100;
+      });
+      console.log(maparray);
+      //traverse map or forEach using and sum of array
+      let sum = 0;
+      let summaparray = arrr.map((ele) => {
+        sum = sum + ele;
+      });
+      console.log(sum); //120
+
+      // <!--  4) reduce() -->
+
+      let add = numbers.reduce((acc, ele) => {
+        return acc + ele;
+      });
+      console.log(add); //120
+//=================================================================
+  
+      let gnum=numbers.filter((ele)=>{
+        return ele > 25
+      }).map((ele)=>{
+        return  ele+100;
+      }).reduce((acc,ele)=>{
+         return acc+=ele
+      })
+      console.log(gnum);
+
+      //==================================================================
+     console.log("=============");
+      let arrs=[100,88,66,44,43]
+      arrs.forEach((ele ,index,a)=>{ 
+        console.log(ele,index,a);
+      },1)//1----intialize for accumulator.
+
+     //  <!--  sort -->
+     //-------------------
+     let unsortedarr=[90,4,1,44,88]
+     let asc=unsortedarr.sort((a,b)=>{
+      return a-b;
+     })
+     console.log(asc); //[1, 4, 44, 88, 90]      
+      
+     let des=unsortedarr.sort((a,b)=>{
+      return b-a;
+     })
+     console.log(des);//[90, 88, 44, 4, 1]
+    </script>
+  </body>
+</html>

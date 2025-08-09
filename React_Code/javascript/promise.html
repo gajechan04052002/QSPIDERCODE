@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Promise</title>
+</head>
+<body>
+    <h1>Promise</h1>
+    // Promise is Javascript object .
+    //we can create promise by using new keyboard.
+    //it is a asynchronized.
+    // it is having two parameters they are resolve, reject.
+     
+    //states---->1.pending   2. fulfilled  3.rejected
+    <script>
+        let p=new Promise((resolve,reject)=>{
+
+        resolve("i am present to give the mock");
+        //reject ("i am absent...")
+        })
+       p.then((data)=>{
+        console.log(data); //>>>>>> resolve("i am present to give the mock");
+       }) .catch((err)=>{  
+        console.log(err);  // >>>>> reject ("i am absent...")
+       }).finally(
+        console.log("Excetued..")
+       )
+//--------------------------------------------------------------------
+       let p1=new Promise((resolve,reject)=>{
+        resolve("hi i am here...")
+       })
+       p1.then((data)=>{
+        console.log(data);
+       }).catch((err)=>{
+        console.log(err);
+       }).finally(
+        console.log("Excetuted...")
+       )
+
+       //<!-- Promise Methods -->
+       //1.Promise.any()
+       //2.Promise.all()
+       //3.Promise.allsee..()
+       //4.Promise.race()
+
+       //------------------------------------------------------------------------
+    </script>
+</body>
+</html>

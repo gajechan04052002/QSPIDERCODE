@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>event</title>
+    <style>
+        button{
+            padding:20px;
+            letter-spacing: 2px;;
+        }
+        #box1 {
+            height:100px;
+            width:100px;
+            border:1px solid red;
+        }
+        #box2{
+             height:100px;
+            width:100px;
+            border:1px solid red;
+        }
+        .box3{
+               height:100px;
+            width:100px;
+            border:1px solid red;
+        }   
+        .box4{
+            height:150px;
+            width:150px;
+            border:2px solid black;
+            border-radius: 10px;
+        } 
+        form{
+            width:300px;
+            background-color: black;
+            padding:10px 20px;
+            
+        }
+        form >label{
+            color:white;
+            display:black;
+            font-weight: bold;
+            font-size: 20px;
+            margin-bottom:5px;
+        }
+        input{
+            padding:10px;
+            display:block;
+            border-radius: 5px;
+            width:80%;
+            margin-bottom:10px;
+
+        }
+        #sub{
+                        padding:10px;
+            display:block;
+            border-radius: 5px;
+            width:50%;
+            margin-left: 60px;
+        }
+    </style>
+</head>
+<body>
+   <h1>event</h1> 
+   <button onclick="display()">Submit</button>
+
+   <div id="box1" onmouseover="m1()" onmouseout="m2()">
+
+   </div>
+   <div id="box2">
+    <p>Lorem ipsum dolor sit amet.</p>
+   </div>
+
+
+   <button onclick="copy()">click</button>
+   
+
+   <button onclick="create()" >new div</button>
+
+   <button id="btn3" >event Listener</button>
+   <div class="box4">
+
+   </div>
+
+   <!-- keyboard event -->
+
+  
+  <input type="text" id="input1">
+
+  <div class="print">
+
+ </div>
+
+ <select name="" id="">
+    <option value="red">red</option>
+    <option value="green">green</option>
+    <option value="blue">blue</option>
+ </select>
+
+ <form action="">
+    <label for="">Name</label>
+    <input type="text" id="username">
+     <label for="">password</label>
+    <input type="password" name="" id="pass">
+    <button id="sub">submit</button>
+ </form>
+   <script>
+   
+    let display=()=>{
+        console.log("i am display function");
+    }
+
+    let m1=()=>{
+        let box=document.getElementById("box1")
+        box.style.backgroundColor="green"
+    }
+     let m2=()=>{
+        let box=document.getElementById("box1")
+        box.style.backgroundColor="yellow"
+    }
+    let copy=()=>{
+        let box2=document.getElementById("box2")
+       code= box2.innerHTML
+       let box1=document.getElementById("box1")
+       box1.innerHTML=code
+
+    }
+     let create=()=>{
+      let div=  document.createElement("div")
+      let box2=document.getElementById("box2")
+      let code =box2.innerHTML
+      div.innerHTML=code
+      div.classList.add("box3")
+      box2.after(div)
+      console.log("created");
+      
+    }
+   // <!-- Event Listener -->
+   let btn3=document.getElementById("btn3")
+   btn3.addEventListener("click",()=>{
+    alert("I am event Listener")
+   })
+
+   let box4=document.querySelector(".box4")
+   box4.addEventListener("mouseover",()=>{
+    box4.style.backgroundColor="green"
+   })
+    box4.addEventListener("mouseout",()=>{
+    box4.style.backgroundColor="blue"
+   })
+   //---------------------
+
+   let input1=document.querySelector("#input1")
+   input1.addEventListener("keydown",()=>{
+    console.log("key down trigger")
+   })
+   
+   input1.addEventListener("keyup",(e)=>{
+    let print=document.querySelector(".print")
+    print.innerText =e.target.value
+    console.log("key up triggered")
+   })
+
+   //------------------
+
+   //<!-- form event -->
+
+   let select =document.querySelector("select")
+   select.addEventListener("change",(e)=>{
+    document.body.style.backgroundColor=e.target.value
+   })
+
+   let form =document.querySelector("form")
+
+   form.addEventListener("submit",(e)=>{
+    e.preventDefault()  // refresh again click submit button
+
+    username=document.getElementById("username").value
+    pass =document.getElementById("pass").value
+
+    console.log({username,pass});
+    console.log("submitted");
+   })
+   </script>
+</body>
+</html>

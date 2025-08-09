@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Test web page</title>
+    <style>
+      legend:hover {
+        color: dodgerblue;
+        cursor: pointer;
+      }
+      fieldset {
+       
+        box-shadow: darkseagreen;
+        background-image: url("./photo_2024-12-19_16-57-16.jpg");
+        background-size: contain;
+        background-repeat: no-repeat;
+
+        background-color: aliceblue;
+        float: center;
+      }
+
+      div {
+        margin-left: 50%;
+        height: auto;
+       
+      }
+      #check:hover {
+        border: green;
+        transition: 1s;
+      }
+      body {
+        background-color: white;
+      }
+      input:hover {
+        border-color: red;
+        transition: 1s;
+      }
+      #email:valid {
+        color: green;
+      }
+      #email:invalid {
+        color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <fieldset>
+        <legend>Email</legend>
+        <form action="">
+          <label for="name">Name</label>
+          <input type="text" placeholder="Enter Name" />
+          <br />
+          <br />
+          <label for="gmail" id="email">Gmail</label>
+          <input type="email" placeholder="Enter email" />
+          <br />
+          <br />
+          <label for="date">Date</label>
+          <input type="date" />
+          <br />
+          <br />
+          <label for="course">course</label>
+          <select name="course">
+            <option value="sql">sql</option>
+            <option value="java">Java</option>
+            <option value="web tech">webtech</option>
+          </select>
+          <br />
+          <br />
+          <label for="Address">Address</label><br />
+          <textarea name="Address" cols="30" rows="5"></textarea><br />
+          <br />
+          <input type="radio" name="gender" />Male
+          <input type="radio" name="gender" />Female
+          <br />
+          <br />
+          <label for="File">File Upload</label>
+          <input type="file" multiple />
+          <br />
+          <br />
+          <input type="checkbox" id="check" />I agree
+          <br />
+          <br />
+          <button><a href="./test1.html">Sign up</a></button>
+        </form>
+      </fieldset>
+    </div>
+    <a href="./table.html" target="box">table</a>
+    <a href="./Marque.html" target="box">marque</a>
+    <br />
+
+    <iframe
+      src=""
+      name="box"
+      frameborder="0"
+      height="500"
+      width="700"
+      border="1"
+    ></iframe>
+  </body>
+</html>

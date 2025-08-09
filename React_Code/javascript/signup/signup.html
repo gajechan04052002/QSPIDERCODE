@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign up</title>
+    <style>
+        .outer{
+            height:100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+           
+        }
+        .inner{
+            height:220px;
+            width:200px;
+            background-color:gainsboro;
+            padding: 20px; 
+            border-radius: 10px;
+        }
+        input{
+            margin-bottom:10px;
+        }
+        button {
+            padding:8px;
+            margin-left:60px;
+            border-radius: 7px;
+            
+        }
+        h1{
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    <div class="outer">
+        <div class="inner">
+            <h1>Sign UP</h1>
+            <form action="">
+                <label for="username">Name</label>
+                <input type="text" id="username">
+
+                <label for="userpass">Password</label>
+                <input type="password" id="userpass">
+
+                <button>Sign UP</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        let form =document.querySelector("form")
+        form.addEventListener("submit",(e)=>{
+            e.preventDefault()
+            let username=document.getElementById("username").value
+            let pass=document.getElementById("userpass").value
+            //adding the data ino localstorge
+
+            localStorage.setItem("loginName" ,username)
+            localStorage.setItem("loginpass",pass)
+            alert("sign up done sucessfully")
+            console.log("submitted");
+            open("./login.html")
+
+        })
+    </script>
+</body>
+</html>

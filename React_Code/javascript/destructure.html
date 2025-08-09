@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>destructure</title>
+
+</head>
+<body>
+    <h1>destructure</h1>
+    <script>
+        let ob={
+            sname:"rahul",
+            age:10,
+            phno:7550048737
+        }
+        console.log(ob.sname);//rahul
+        console.log(ob.age);//10
+        console.log(ob.phno);//7550048737
+
+       // <!-- Object Destructure -->
+        let {sname,age,phno}=ob;
+        console.log(sname);//rahul
+//=============================================================
+        //<!-- array destructure -->
+        let arr=[100,200,300,400,500.600];
+
+        let [a,b,c,d,e,f]=arr;
+        console.log(b); //200
+        console.log(c); //300
+        console.log(d); //400
+
+        //<!-- rest parameter -->
+
+        // the rest parameter is used to group the remaining elements into an array.
+        //it collects "the rest" of the arguments that were not explicity specified.
+        // the rest parameter is representednby three dots(...). 
+
+        let display= (a,b,...c)=>{
+            console.log("i am display function");
+            console.log(a);//10
+            console.log(b);//20
+            console.log(c);// [30, 40, 50, 60, 70]
+        }
+        display(10,20,30,40,50,60,70);
+
+
+        //<!--spread OPerator  -->
+        //---------------------------
+        // the spread operator in Javascript allows to expand an array ,object ,or iterable 
+        //into individual elements.
+
+        //it is often used to copy ,merge,or pass elements.
+
+        //the spread operator is represented by three dots(...).
+        
+        let arr2=[10,20,30]
+        let copy =arr2;  // shallow copy
+        console.log(copy);///[10, 20, 30]
+        copy.push(300);
+        console.log(copy);// [10, 20, 30, 300]
+         console.log(arr2);// [10, 20, 30, 300]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     
+
+        // <!-- deep copy -->
+        let arr3=[10,20,50];
+        let copy2=[...arr3];
+        
+        let copy3=JSON.parse(JSON.stringify(arr3));
+        copy3.push("hello");
+        copy2.push(500);
+        console.log(copy2);
+        console.log(arr3);
+        console.log(copy3);
+
+
+
+    </script>
+</body>
+</html>

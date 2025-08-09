@@ -1,0 +1,31 @@
+body{
+  background-color: antiquewhite;
+}
+button{
+  padding:5px;
+  text-transform: capitalize;
+  margin:10px;
+  border-radius: 5px;
+  border:none;
+  outline:none;
+  background-color:lightcoral;
+  width:20%;
+  color:white;
+}
+button:hover{
+  background-color: brown;
+  color:chartreuse;
+  border:1px solid chartreuse;
+}
+.change{
+  height:100px;
+  width:100px;
+  background-color: black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color:yellow;
+  text-shadow: 2px 2px 3px white;
+  
+}

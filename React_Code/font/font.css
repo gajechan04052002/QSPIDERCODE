@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik+Vinyl&display=swap');
+
+
+/*Font Family*/
+*{
+    font-family:Rubik Vinyl, serif;
+    font-family:none;
+}
+
+h1:hover {
+  color:bi;
+}
+.header > p {
+  font-size: 20px;
+  font-weight: bold;
+  
+}
+.section >p:hover{
+    font-style:italic;
+   
+}
+
+

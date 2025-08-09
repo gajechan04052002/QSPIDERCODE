@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fetch</title>
+  </head>
+  <body>
+    <h1>fetch in Javascrpt</h1>
+    <script>
+      //https://fakestoreapi.com/products
+
+      //  <!-- fetch -->
+      //fetch is used to fetch the data any API's
+      //it will return one promise.
+      //when ever we get one promise we should write .then() & .catch() method.
+
+      let fetchedData = fetch("https://fakestoreapi.com/products");
+      //console.log(fetchedData);
+      fetchedData
+        .then((data) => {
+          //  console.log(data);
+          let jsonData = data.json();
+          // console.log(jsonData);
+
+          jsonData
+            .then((dd) => {
+              console.log(dd);
+            })
+            .catch((err) => {
+              console.log(err);
+            });
+        })
+        .catch((err) => {
+          console.log(err);
+        });
+    </script>
+  </body>
+</html>

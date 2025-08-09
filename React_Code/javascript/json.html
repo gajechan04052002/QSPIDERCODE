@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Json</title>
+    
+</head>
+<body>
+    <h1>Json</h1>
+    <script>
+       // <!-- JSON - (javascript object notation )-->
+
+       //JSON (javascript object notation ) is a lightweight 
+       //data-interchange format is easy for humans to read and write ,
+       //and easy for machines to parse and generate.
+
+
+        // <!-- Advantages of JSON -->
+
+       // ? - Human-Readable:
+       //-------------------
+       // JSON's structures is easy for developers to understand and write.
+
+       // ? - LightWeight:
+       //-----------------
+       // JSON is a minimal format that reduces the size of the data being transmitted.
+
+       // ? - Language-Independent
+       //---------------------------
+       //Json can be used with many programming language.
+       // including Javascript,python,ruby,java,etc....
+       
+        let ob={
+            ob_name:"pen",
+            price:50,
+            color:"red"
+        }
+        console.log(ob);//{ob_name: 'pen', price: 50, color: 'red'}
+        //<!-- JSON types -->
+        //<!-- 1) JSON.stringify() -->
+        //  this method will convert any javascript object to json.
+
+        let jsonData =JSON.stringify(ob);
+        console.log(jsonData); //{"ob_name":"pen","price":50,"color":"red"}
+        console.log(typeof jsonData);// string
+
+        //<!-- 2) JSON.parse() -->
+        // it is used to convert json into javascript object.
+        let ob2=JSON.parse(jsonData);
+        console.log(ob2);//{ob_name: 'pen', price: 50, color: 'red'}
+        console.log(typeof ob2);// object
+
+      
+
+        
+    </script>
+</body>
+</html>

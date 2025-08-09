@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form in Html</title>
+    <style>
+      marquee {
+        background-color: bisque;
+      }
+      fieldset {
+        background-color: bisque;
+      }
+      label:hover {
+        color: firebrick;
+      }
+      button:hover {
+        background-color: chocolate;
+      }
+    </style>
+  </head>
+  <body>
+    <marquee behavior="scroll" direction="right" scrollamount="10">
+      <h1>Student Details</h1></marquee
+    >
+    <form action="" autocomplete="off">
+      <fieldset>
+        <legend>Student Information</legend>
+        <label for="sn">Student Name</label>
+        <input
+          type="text"
+          id="sn"
+          name="sname"
+          placeholder="Enter Your Name"
+          required
+        />
+        <br /><br />
+        <label for="ph">Phone Number</label>
+        <input
+          type="tel"
+          name=""
+          id="ph"
+          name="sphno"
+          placeholder="Enter Your Number"
+          maxlength="10"
+        />
+        <br /><br />
+        <label for="pw">Password</label>
+        <input
+          type="password"
+          name="password"
+          id="pw"
+          placeholder="Enter Your Password"
+          maxlength="6"
+          minlength="3"
+        /><br /><br />
+        <label for="ag">Student Age</label>
+        <input type="number" name="age" id="ag" placeholder="Enter Your Age" />
+        <br /><br />
+        <label for="em">Student Email</label>
+        <input
+          type="email"
+          name="Email"
+          id="em"
+          placeholder="Enter your Email"
+        />
+        <br /><br />
+        <label for="sb">Subjects</label>
+        <input type="checkbox" name="sub1" id="html" value="html" />
+        <label for="html">HTML</label>
+        <input type="checkbox" name="sub2" id="css" value="Css" /><label
+          for="css"
+          >CSS</label
+        >
+        <input type="checkbox" name="sub3" id="js" value="javascript" /><label
+          for="js"
+          >JAVASCRIPT</label
+        >
+        <br />
+        <br />
+        <label for="g">Gender</label>
+        <input type="radio" id="m" name="gender " value="male" /><label for="m"
+          >Male</label
+        >
+        <input type="radio" id="f" name="gender " value="female" /><label
+          for="f"
+          >Female</label
+        >
+        <input type="radio" id="ot" name="gender " value="others" /><label
+          for="ot"
+          >Others</label
+        >
+        <br /><br />
+        <label for="c">Select the Course</label>
+        <select name="course" id="c">
+          <option value="No Select">None</option>
+          <option value="Java Full Stack">Java Full Stack</option>
+          <option value="Python Full Stack">Python Full Stack</option>
+          <option value="Data Analyst">Data Analyst</option>
+          <option value="Data Science">Data Science</option>
+        </select>
+        <br /><br />
+        <label for="adss">Address</label><br />
+        <textarea
+          name="Address"
+          id="adss"
+          rows="5"
+          cols="40"
+          placeholder="Enter Your Address..."
+        ></textarea>
+        <br /><br />
+        <label for="sal">Salary</label>
+        <input type="range" name="salary" id="sal" min="25000" max="400000" />
+        <br /><br />
+        <label for="dob">Date Of Birth</label
+        ><input type="date" name="DOB" id="dob" /> <br /><br /><button
+          type="submit"
+        >
+          <a href="./test1.html">Sign Up</a>
+        </button>
+        <button type="reset">Reset</button>
+      </fieldset>
+    </form>
+  </body>
+</html>

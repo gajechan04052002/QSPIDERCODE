@@ -1,0 +1,103 @@
+*{
+    padding:0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.nav{
+    background-color: black;
+    color:white;
+    display:flex;
+    height: 80px;
+    justify-content: space-around;
+    align-items: center;
+}
+.main{
+    background-image: url("./marvels-spider-man-miles-morales-gameplay-playstation-5-3840x2160-3446.jpg");
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 2px;
+    background-attachment: fixed;
+}
+.main1{
+    background-image: url("./marvels-spider-man-4096x1738-13276.jpeg");
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 2px;
+    background-attachment: fixed;
+}
+.main2{
+    background-image: url("./spider-man-4k-wallpapers.jpg");
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 2px;
+    background-attachment: fixed;
+}
+.main3{
+    background-image: url("./spiderman\ face.jpg");
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 2px;
+    background-attachment: fixed;
+}
+.main4{
+    background-image: url("./spiderman\ selfie.webp");
+    height: 700px;
+    background-repeat: no-repeat;
+    background-size:auto;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+    margin-bottom: 2px;
+    background-attachment: fixed;
+}
+
+h1,p{
+    color:white;
+    text-transform: capitalize;
+   
+}
+ul{
+    display:flex;
+    
+    justify-content: center;
+}
+ul >li{
+    list-style-type: none;
+    margin-right:50px;;
+    font-weight: bold;
+    font-size:20px;
+}
+button{
+    padding:10px;
+    background-color: blue;
+    color:white;
+    text-transform: capitalize;
+}
+

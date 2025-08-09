@@ -1,0 +1,110 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.outer {
+  background: linear-gradient(to top right, white, #d5e1df);
+  height: 100vh;
+}
+.outer > .inner {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.outbox {
+  display: block;
+  margin-top:50px;
+}
+.box {
+  background-color: white;
+  height: 320px;
+  width: 360px;
+  padding: 20px;
+  border-radius: 14px;
+  margin-top: 70px;
+}
+input {
+  width: 100%;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #bbbbbb;
+}
+#log {
+  background-color: #004aad;
+  border-radius: 8px;
+  margin-top: 5px;
+  text-transform: capitalize;
+  color:white;
+  font-weight: bold;
+  font-size:15px;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  cursor: pointer;
+}
+#forgotps {
+  margin-top: 10px;
+  text-align: center;
+  text-transform: capitalize;
+}
+hr {
+  margin-bottom: 10px;
+ 
+}
+
+h1 {
+  font-weight: bold;
+  font-size: 65px;
+  color: #004aad;
+}
+#createac {
+  margin-top: 14px;
+  width: 180px;
+  margin-left: 70px;
+  border-radius: 6px;
+  background-color: #74e716;
+  color: white;
+  font-weight: bold;
+  padding: 12px 10px;
+  font-size: 15px;
+  border:none;
+  
+}
+a{
+    text-decoration: none;
+    color:black;
+   
+}
+a:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+#firstpara{
+    font-size: 27px;
+}
+#lastpara{
+  text-align: center;
+}
+span{
+    font-weight: bold;
+}
+input:focus{
+    outline:#004aad;
+    border:1px solid #004aad;
+    box-shadow:1px 1px 1px #004aad;
+}
+#createac:hover{
+  background-color: #4aa004;
+}
+#log:hover{ 
+    background-color: #3f83db;
+    color:white;
+}
+a:hover{
+    text-decoration: underline;
+    color:black;
+}
